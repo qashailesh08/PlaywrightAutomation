@@ -1,0 +1,22 @@
+[
+  {
+    "email": "qa.shailesh08@gmail.com",
+    "password": "shailesh08",
+    "validity": "valid"
+  },
+  {
+    "email": "shailesh08@gmail.com",
+    "password": "shailesh08",
+    "validity": "invalid"
+  },
+  {
+    "email": "qa.shailesh08@gmail.com",
+    "password": "shailesh",
+    "validity": "invalid"
+  },
+  {
+    "email": "",
+    "password": "",
+    "validity": "invalid"
+  }
+]

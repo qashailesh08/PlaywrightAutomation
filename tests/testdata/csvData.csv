@@ -1,0 +1,5 @@
+email,password,validity
+qa.shailesh08@gmail.com,shailesh08,valid
+qa.shailesh08@gmail.com,password,invalid
+tester231@gmail.com,shailesh08,invalid
+,,invalid
