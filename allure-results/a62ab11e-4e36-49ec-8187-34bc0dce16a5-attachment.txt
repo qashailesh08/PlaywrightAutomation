@@ -1,0 +1,25 @@
+Original options: [
+  'Red',   'Blue',
+  'Green', 'Yellow',
+  'Red',   'White',
+  'Green'
+]
+Sorted options: [
+  'Blue',   'Green',
+  'Green',  'Red',
+  'Red',    'White',
+  'Yellow'
+]
+Original Array:  [
+  'Cat',      'Cheetah',
+  'Deer',     'Dog',
+  'Elephant', 'Fox',
+  'Giraffe',  'Lion',
+  'Rabbit',   'Zebra'
+]
+Sorted Array:  [
+  'Blue',   'Green',
+  'Green',  'Red',
+  'Red',    'White',
+  'Yellow'
+]

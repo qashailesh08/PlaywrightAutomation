@@ -1,0 +1,8 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="8.979576">
+<testsuite name="reportcontent\reportorhtml.spec.ts" timestamp="2026-06-07T02:18:48.405Z" hostname="chromium" tests="2" failures="0" skipped="0" time="9.492" errors="0">
+<testcase name="Verify Logo" classname="reportcontent\reportorhtml.spec.ts" time="4.435">
+</testcase>
+<testcase name="Search Laptop" classname="reportcontent\reportorhtml.spec.ts" time="5.057">
+</testcase>
+</testsuite>
+</testsuites>

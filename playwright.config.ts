@@ -20,21 +20,34 @@ export default defineConfig({
   // expect: { timeout: 10000 },
 
   /* Run tests in files in parallel */
-  // fullyParallel: true,
+  fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
   forbidOnly: !!process.env.CI,
   /* Retry on CI only */
   retries: process.env.CI ? 2 : 0,
   // retries:
   /* Opt out of parallel tests on CI. */
-  workers: process.env.CI ? 1 : undefined,
-  // workers:4, // done by shailesh
+  // workers: process.env.CI ? 1 : undefined,
+  workers: 2, // done by shailesh
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
-  reporter: 'html',
+  // reporter: 'html',
+  // reporter: 'allure-playwright',    // done by shailesh
+  
+  reporter: [['html', { open: 'always', outputFolder: 'html-report' }],
+  // ['list'],
+  // ['line'],
+  // ['dot'],
+  // ['json', { outputFile: 'result.json' }],
+  // ['junit', { outputFile: 'result.xml' }],
+  ['allure-playwright'],
+  ['./my_custom_reporter.ts'] 
+
+  ], // done by shailesh kumar
+
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
-    screenshot:'only-on-failure',  // screen shot by Shailesh
-    video:'retain-on-failure',     // records video by Shailesh
+    screenshot: 'only-on-failure',  // screen shot by Shailesh
+    video: 'retain-on-failure',     // records video by Shailesh
 
     /* Base URL to use in actions like `await page.goto('')`. */
     // baseURL: 'http://localhost:3000',
@@ -50,17 +63,17 @@ export default defineConfig({
       use: { ...devices['Desktop Chrome'] },
       // fullyParallel: true,
     },
-/*
-     {
-       name: 'firefox',
-       use: { ...devices['Desktop Firefox'] },
-     },
- 
-     {
-       name: 'webkit',
-       use: { ...devices['Desktop Safari'] },
-     },
- */
+    /*
+         {
+           name: 'firefox',
+           use: { ...devices['Desktop Firefox'] },
+         },
+     
+         {
+           name: 'webkit',
+           use: { ...devices['Desktop Safari'] },
+         },
+     */
     /* Test against mobile viewports. */
     // {
     //   name: 'Mobile Chrome',

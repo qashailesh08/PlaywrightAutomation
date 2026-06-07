@@ -1,0 +1,4 @@
+type of dialog is:  prompt
+Dialog Text:  Please enter your name:
+Default Value of pormpt is:  Harry Potter
+entered value in text box:  Hello Derry! How are you today?

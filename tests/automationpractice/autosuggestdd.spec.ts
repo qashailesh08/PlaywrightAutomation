@@ -5,7 +5,7 @@ test('Auto Suggest dropdown', async ({ page }) => {
 
     await page.locator("//span[@class='b3wTlE']").click();
     await page.locator("//input[@name='q']").first().fill("smart"); // search text
-    // get all suggest option = strn +shift+p  ==m freese the page on DOM -  emulate focused page
+    // get all suggest option = ctrn +shift+p  ==m freese the page on DOM -  emulate focused page
     // count options 
     await page.waitForTimeout(5000);
     const options: Locator = page.locator("ul>li");
